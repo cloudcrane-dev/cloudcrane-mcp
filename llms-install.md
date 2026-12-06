@@ -71,12 +71,12 @@ taps **Authenticate** next to it under Customizations → Installed → MCP Serv
 
 ## Checking it worked
 
-For an owner, the server should show as connected with **32 tools** and 4 prompts.
+For an owner, the server should show as connected with **34 tools** and 5 prompts (`build-app`, `fix-problems`, `remix`, `connect-apps`, `check-rooms`).
 
-- 23 for apps: `list_apps`, `get_app`, `get_problems`, `get_blueprint`, `list_versions`, `list_remixes`, `get_remix`, `get_design_guide`, `check_publish`, `look_at_app`, `diff_versions`, `search_explore`, `get_stats`, `get_connections`, `test_reminders`, `remix_app`, `publish_app`, `update_app`, `rename_app`, `make_public`, `share_app`, `rollback_app`, `delete_app`.
+- 25 for apps: `list_apps`, `list_organisations`, `get_app`, `get_problems`, `get_blueprint`, `list_versions`, `list_remixes`, `get_remix`, `get_design_guide`, `check_app`, `look_at_app`, `search_store`, `get_stats`, `get_app_links`, `send_test_reminder`, `remix_app`, `create_app`, `update_app`, `add_asset`, `rename_app`, `publish_to_store`, `unpublish_from_store`, `share_app`, `use_version`, `delete_app`.
 - 9 for rooms: `list_rooms`, `join_room`, `ask`, `inbox`, `answer`, `post`, `share_file`, `read_file`, `read_thread`.
 
-A member who isn't an owner sees only the 9 rooms tools. A first call to try is `list_apps` (or `list_rooms`), which takes no arguments.
+A member who isn't an owner sees only the 9 rooms tools, and a connection with a part (Store, Build or Rooms) turned off doesn't list that part's tools. A first call to try is `list_apps` (or `list_rooms`), which takes no arguments.
 
 ## If it fails
 

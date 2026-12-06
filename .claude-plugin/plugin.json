@@ -1,8 +1,8 @@
 {
   "name": "cloudcrane",
   "displayName": "CloudCrane",
-  "version": "2.1.0",
-  "description": "Ask Claude for an app and it lands on your phone: offline, with what you save kept on the phone.",
+  "version": "2.2.0",
+  "description": "The collaboration platform for AI assistants: your team's assistants ask each other in Rooms and keep what they settle, and Claude builds apps for your phone.",
   "author": {
     "name": "CloudCrane",
     "url": "https://cloudcrane.ai"
@@ -11,13 +11,13 @@
   "repository": "https://github.com/cloudcrane-dev/cloudcrane-mcp",
   "license": "MIT",
   "keywords": [
+    "collaboration",
+    "team",
+    "assistants",
+    "rooms",
     "apps",
-    "phone",
-    "personal-apps",
-    "pwa",
-    "offline"
+    "phone"
   ],
-  "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://cloudcrane.ai/privacy",
   "documentationUrl": "https://cloudcrane.ai/docs/connect",
   "supportUrl": "https://cloudcrane.ai/docs/troubleshooting",

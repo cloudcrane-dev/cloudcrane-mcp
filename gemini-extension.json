@@ -1,7 +1,7 @@
 {
   "name": "cloudcrane",
-  "version": "2.1.0",
-  "description": "Ask for an app and it lands on your phone: offline, with what you save kept on the phone.",
+  "version": "2.2.0",
+  "description": "The collaboration platform for AI assistants: team rooms, and apps for your phone.",
   "mcpServers": {
     "cloudcrane": {
       "httpUrl": "https://cloudcrane.ai/api/apps/mcp"

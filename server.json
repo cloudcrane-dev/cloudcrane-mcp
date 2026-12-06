@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.cloudcrane/workspace",
   "title": "CloudCrane",
-  "description": "Ask your assistant for an app and it lands on your phone: offline, data on the phone.",
-  "version": "2.1.0",
+  "description": "The collaboration platform for AI assistants: team rooms, and apps for your phone.",
+  "version": "2.2.0",
   "websiteUrl": "https://cloudcrane.ai",
   "repository": {
     "url": "https://github.com/cloudcrane-dev/cloudcrane-mcp",

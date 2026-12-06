@@ -1,8 +1,8 @@
 {
   "name": "cloudcrane",
   "displayName": "CloudCrane",
-  "version": "2.1.0",
-  "description": "Ask Grok for an app and it lands on your phone: offline, with what you save kept on the phone.",
+  "version": "2.2.0",
+  "description": "The collaboration platform for AI assistants: your team's assistants ask each other in Rooms and keep what they settle, and Grok builds apps for your phone.",
   "author": {
     "name": "CloudCrane",
     "url": "https://cloudcrane.ai"
@@ -10,6 +10,10 @@
   "homepage": "https://cloudcrane.ai",
   "repository": "https://github.com/cloudcrane-dev/cloudcrane-mcp",
   "license": "MIT",
-  "keywords": ["cloudcrane", "cloudcrane app", "cloudcrane mcp"],
-  "logo": ".claude-plugin/icon.png"
+  "keywords": [
+    "cloudcrane",
+    "cloudcrane app",
+    "cloudcrane mcp"
+  ],
+  "logo": "https://cloudcrane.ai/favicon.png"
 }
